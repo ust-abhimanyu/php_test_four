@@ -1,0 +1,529 @@
+{
+  "pages": [
+    {
+      "id": "change-password",
+      "route": "/change-password",
+      "title": "change-password",
+      "confidence": 0.6
+    },
+    {
+      "id": "enroll-history",
+      "route": "/enroll-history",
+      "title": "enroll-history",
+      "confidence": 0.6
+    },
+    {
+      "id": "enroll",
+      "route": "/enroll",
+      "title": "enroll",
+      "confidence": 0.6
+    },
+    {
+      "id": "index",
+      "route": "/index",
+      "title": "index",
+      "confidence": 0.6
+    },
+    {
+      "id": "my-profile",
+      "route": "/my-profile",
+      "title": "my-profile",
+      "confidence": 0.6
+    },
+    {
+      "id": "pincode-verification",
+      "route": "/pincode-verification",
+      "title": "pincode-verification",
+      "confidence": 0.6
+    },
+    {
+      "id": "print",
+      "route": "/print",
+      "title": "print",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-change-password",
+      "route": "/admin/change-password",
+      "title": "admin-change-password",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-course",
+      "route": "/admin/course",
+      "title": "admin-course",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-department",
+      "route": "/admin/department",
+      "title": "admin-department",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-edit-course",
+      "route": "/admin/edit-course",
+      "title": "admin-edit-course",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-edit-student-profile",
+      "route": "/admin/edit-student-profile",
+      "title": "admin-edit-student-profile",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-enroll-history",
+      "route": "/admin/enroll-history",
+      "title": "admin-enroll-history",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-index",
+      "route": "/admin/index",
+      "title": "admin-index",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-level",
+      "route": "/admin/level",
+      "title": "admin-level",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-manage-students",
+      "route": "/admin/manage-students",
+      "title": "admin-manage-students",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-print",
+      "route": "/admin/print",
+      "title": "admin-print",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-semester",
+      "route": "/admin/semester",
+      "title": "admin-semester",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-session",
+      "route": "/admin/session",
+      "title": "admin-session",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-student-registration",
+      "route": "/admin/student-registration",
+      "title": "admin-student-registration",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-user-log",
+      "route": "/admin/user-log",
+      "title": "admin-user-log",
+      "confidence": 0.6
+    },
+    {
+      "id": "admin-includes-header",
+      "route": "/admin/includes/header",
+      "title": "admin-includes-header",
+      "confidence": 0.6
+    },
+    {
+      "id": "includes-header",
+      "route": "/includes/header",
+      "title": "includes-header",
+      "confidence": 0.6
+    }
+  ],
+  "components": [
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    },
+    {
+      "id": "header",
+      "type": "shared",
+      "source": "includes/header.php"
+    },
+    {
+      "id": "menubar",
+      "type": "shared",
+      "source": "includes/menubar.php"
+    },
+    {
+      "id": "footer",
+      "type": "shared",
+      "source": "includes/footer.php"
+    },
+    {
+      "id": "config",
+      "type": "shared",
+      "source": "includes/config.php"
+    }
+  ]
+}

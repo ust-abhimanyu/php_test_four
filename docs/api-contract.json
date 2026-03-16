@@ -1,0 +1,212 @@
+{
+  "api/Admin/validate-password": {
+    "method": "POST",
+    "controller": "Admin",
+    "path": "api/Admin/validate-password"
+  },
+  "api/Admin/change-password": {
+    "method": "PUT",
+    "controller": "Admin",
+    "path": "api/Admin/change-password"
+  },
+  "api/Admin/check-student-regno/{regno}": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/check-student-regno/{regno}"
+  },
+  "api/Admin/courses": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/courses"
+  },
+  "api/Admin/courses/{id}": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/courses/{id}"
+  },
+  "api/Admin/departments": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/departments"
+  },
+  "api/Admin/departments/{id}": {
+    "method": "DELETE",
+    "controller": "Admin",
+    "path": "api/Admin/departments/{id}"
+  },
+  "api/Admin/students/{regno}/profile": {
+    "method": "PUT",
+    "controller": "Admin",
+    "path": "api/Admin/students/{regno}/profile"
+  },
+  "api/Admin/students/{regno}": {
+    "method": "DELETE",
+    "controller": "Admin",
+    "path": "api/Admin/students/{regno}"
+  },
+  "api/Admin/enrollment-history": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/enrollment-history"
+  },
+  "api/Admin/login": {
+    "method": "POST",
+    "controller": "Admin",
+    "path": "api/Admin/login"
+  },
+  "api/Admin/levels": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/levels"
+  },
+  "api/Admin/levels/{id}": {
+    "method": "DELETE",
+    "controller": "Admin",
+    "path": "api/Admin/levels/{id}"
+  },
+  "api/Admin/logout": {
+    "method": "POST",
+    "controller": "Admin",
+    "path": "api/Admin/logout"
+  },
+  "api/Admin/students/{regno}/password": {
+    "method": "PUT",
+    "controller": "Admin",
+    "path": "api/Admin/students/{regno}/password"
+  },
+  "api/Admin/students": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/students"
+  },
+  "api/Admin/courses/{courseId}/print": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/courses/{courseId}/print"
+  },
+  "api/Admin/semesters": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/semesters"
+  },
+  "api/Admin/semesters/{id}": {
+    "method": "DELETE",
+    "controller": "Admin",
+    "path": "api/Admin/semesters/{id}"
+  },
+  "api/Admin/sessions": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/sessions"
+  },
+  "api/Admin/sessions/{id}": {
+    "method": "DELETE",
+    "controller": "Admin",
+    "path": "api/Admin/sessions/{id}"
+  },
+  "api/Admin/students/register": {
+    "method": "POST",
+    "controller": "Admin",
+    "path": "api/Admin/students/register"
+  },
+  "api/Admin/userlogs": {
+    "method": "GET",
+    "controller": "Admin",
+    "path": "api/Admin/userlogs"
+  },
+  "api/Standalone/validate-password": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/validate-password"
+  },
+  "api/Standalone/change-password": {
+    "method": "PUT",
+    "controller": "Standalone",
+    "path": "api/Standalone/change-password"
+  },
+  "api/Standalone/check-enrollment": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/check-enrollment"
+  },
+  "api/Standalone/course-enrollment-count": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/course-enrollment-count"
+  },
+  "api/Standalone/course-available-seats": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/course-available-seats"
+  },
+  "api/Standalone/enroll-history": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/enroll-history"
+  },
+  "api/Standalone/enroll": {
+    "method": "POST",
+    "controller": "Standalone",
+    "path": "api/Standalone/enroll"
+  },
+  "api/Standalone/student-by-regno": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/student-by-regno"
+  },
+  "api/Standalone/sessions": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/sessions"
+  },
+  "api/Standalone/departments": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/departments"
+  },
+  "api/Standalone/levels": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/levels"
+  },
+  "api/Standalone/semesters": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/semesters"
+  },
+  "api/Standalone/courses": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/courses"
+  },
+  "api/Standalone/login": {
+    "method": "POST",
+    "controller": "Standalone",
+    "path": "api/Standalone/login"
+  },
+  "api/Standalone/login-log": {
+    "method": "POST",
+    "controller": "Standalone",
+    "path": "api/Standalone/login-log"
+  },
+  "api/Standalone/logout": {
+    "method": "PUT",
+    "controller": "Standalone",
+    "path": "api/Standalone/logout"
+  },
+  "api/Standalone/my-profile": {
+    "method": "PUT",
+    "controller": "Standalone",
+    "path": "api/Standalone/my-profile"
+  },
+  "api/Standalone/verify-pincode": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/verify-pincode"
+  },
+  "api/Standalone/print-enrollment": {
+    "method": "GET",
+    "controller": "Standalone",
+    "path": "api/Standalone/print-enrollment"
+  }
+}
